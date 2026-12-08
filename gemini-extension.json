@@ -1,0 +1,25 @@
+{
+  "name": "mcp-india-mca-company-data",
+  "version": "1.0.4",
+  "description": "MCP server for India MCA Company Data: Indian company and LLP master data and directors by CIN, LLPIN, or name.",
+  "mcpServers": {
+    "mcp-india-mca-company-data": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-india-mca-company-data"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
