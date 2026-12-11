@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs India MCA Company Data actor on Apify. Indian company records as rows.
 
+![India MCA Company Data output sample](docs/screenshots/india-mca-company-data.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
