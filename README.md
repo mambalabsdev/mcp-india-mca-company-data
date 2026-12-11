@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs India MCA Company Data actor on Apify. Indian c
 
 ## What it does
 
-Takes CINs, LLPINs, ZaubaCorp URLs, or company names and returns one row per Indian company or LLP with MCA status, ROC, category, class, incorporation date, capital, registered address, registered email, other names, and current directors with DIN and appointment date.
+Takes CINs, LLPINs, ZaubaCorp URLs, or company names and returns one row per Indian company or LLP with MCA status, ROC, category, class, incorporation date, capital, registered address, registered email, other names, and current directors with DIN and appointment date. Each CIN is also decoded into listing status, state, incorporation year, and ownership type (`cin_listing`, `cin_state`, `cin_incorporation_year`, `cin_ownership`), plus `paid_up_to_authorized_pct`.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 

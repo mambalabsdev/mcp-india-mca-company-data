@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Get India MCA company data",
     description:
-      "Look up Indian companies and LLPs on the MCA registry data that ZaubaCorp shows, by CIN, LLPIN, ZaubaCorp URL, or company name. Returns one row per company with status, ROC, category, class, incorporation date, authorized and paid-up capital, registered address, registered email, and current directors with DIN and appointment date.",
+      "Look up Indian companies and LLPs on the MCA registry data that ZaubaCorp shows, by CIN, LLPIN, ZaubaCorp URL, or company name. Returns one row per company with status, ROC, category, class, incorporation date, authorized and paid-up capital, registered address, registered email, and current directors with DIN and appointment date. Each CIN is decoded into listing status, state, incorporation year, and ownership type, with paid-up capital as a percent of authorized.",
     annotations: {
       title: "Get India MCA company data",
       readOnlyHint: false,
