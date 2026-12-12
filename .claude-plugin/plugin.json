@@ -1,7 +1,7 @@
 {
   "name": "mamba-india-mca-company-data",
   "displayName": "India MCA Company Data",
-  "version": "1.0.4",
+  "version": "1.0.6",
   "description": "MCP server for India MCA Company Data: Indian company and LLP master data and directors by CIN, LLPIN, or name.",
   "author": {
     "name": "Mamba Labs",
@@ -42,7 +42,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-india-mca-company-data@1.0.4"
+        "@mambalabsdev/mcp-india-mca-company-data@1.0.6"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
